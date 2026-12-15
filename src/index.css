@@ -1,0 +1,8 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #f3f1ec;
+  background: #15171c;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
