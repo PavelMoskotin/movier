@@ -33,4 +33,5 @@ jobs:
           fi
 
   redeploy:
+    needs: enrich
     uses: ./.github/workflows/deploy.yml
