@@ -5,6 +5,8 @@ on:
     branches: [main]
 
 permissions:
+  pages: write
+  id-token: write
   contents: write
 
 concurrency:
