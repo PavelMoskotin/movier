@@ -37,3 +37,6 @@ jobs:
   redeploy:
     needs: enrich
     uses: ./.github/workflows/deploy.yml
+    with:
+      ref: 'main'
+    if: success()
