@@ -1,1 +1,2 @@
-tt9288030,Reacher,2022–,"Alan Ritchson, Maria Sten, Malcolm Goodwin"
+tt9288030,Reacher,2022,"Alan Ritchson, Maria Sten, Malcolm Goodwin"
+tt10304142
