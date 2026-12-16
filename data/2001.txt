@@ -1,3 +1,3 @@
 tt0120737,The Lord of the Rings: The Fellowship of the Ring,2001,"Elijah Wood, Ian McKellen, Orlando Bloom"
-tt0218922
-tt0146316
+tt0218922,Original Sin,2001,"Antonio Banderas, Angelina Jolie, Thomas Jane"
+tt0146316,Lara Croft: Tomb Raider,2001,"Angelina Jolie, Jon Voight, Iain Glen"
