@@ -3,5 +3,5 @@ tt22084616,Spider-Man: Brand New Day,2026,"Tom Holland, Zendaya, Mark Ruffalo"
 tt33764258,The Odyssey,2026,"Matt Damon, Tom Holland, Anne Hathaway"
 tt12042730,Project Hail Mary,2026,"Ryan Gosling, Sandra Hüller, James Ortiz"
 tt33612209,The Devil Wears Prada 2,2026,"Meryl Streep, Anne Hathaway, Emily Blunt"
-tt33539520
-tt16995302
+tt33539520,Neagley,2026–,"Maria Sten, Greyston Holt, Adeline Rudolph"
+tt16995302,The Man with the Bag,2026,"Arnold Schwarzenegger, Alan Ritchson, Awkwafina"
