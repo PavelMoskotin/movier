@@ -1,5 +1,5 @@
 tt14371256,Klara and the Sun,2026,"Jenna Ortega, Amy Adams, Mia Tharia"
-tt22084616
-tt33764258
-tt12042730
-tt33612209
+tt22084616,Spider-Man: Brand New Day,2026,"Tom Holland, Zendaya, Mark Ruffalo"
+tt33764258,The Odyssey,2026,"Matt Damon, Tom Holland, Anne Hathaway"
+tt12042730,Project Hail Mary,2026,"Ryan Gosling, Sandra Hüller, James Ortiz"
+tt33612209,The Devil Wears Prada 2,2026,"Meryl Streep, Anne Hathaway, Emily Blunt"
