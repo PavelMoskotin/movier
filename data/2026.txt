@@ -5,3 +5,6 @@ tt12042730,Project Hail Mary,2026,"Ryan Gosling, Sandra Huller, James Ortiz"
 tt33612209,The Devil Wears Prada 2,2026,"Meryl Streep, Anne Hathaway, Emily Blunt"
 tt33539520,Neagley,2026,"Maria Sten, Greyston Holt, Adeline Rudolph"
 tt16995302,The Man with the Bag,2026,"Arnold Schwarzenegger, Alan Ritchson, Awkwafina"
+tt27419420
+tt35538033
+tt36948232
