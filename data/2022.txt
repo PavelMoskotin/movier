@@ -2,3 +2,5 @@ tt9288030,Reacher,2022,"Alan Ritchson, Maria Sten, Malcolm Goodwin"
 tt10304142,Amsterdam,2022,"Christian Bale, Margot Robbie, John David Washington"
 tt12593682,Bullet Train,2022,"Brad Pitt, Joey King, Aaron Taylor-Johnson"
 tt13320622,The Lost City,2022,"Sandra Bullock, Channing Tatum, Daniel Radcliffe"
+tt10648342
+tt1649418

@@ -3,3 +3,4 @@ tt31425731,Playdate,2025,"Alan Ritchson, Kevin James, Banks Pierce"
 tt15940132,War Machine,2026,"Alan Ritchson, Stephan James, Blake Richardson"
 tt31349844,Runner,2026,"Alan Ritchson, Owen Wilson, Rodrigo Santoro"
 tt13650700,A Big Bold Beautiful Journey,2025,"Colin Farrell, Margot Robbie, Jennifer Grant"
+tt7766378

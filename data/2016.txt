@@ -2,3 +2,5 @@ tt2119532,Hacksaw Ridge,2016,"Andrew Garfield, Sam Worthington, Luke Bracey"
 tt2267968,Kung Fu Panda 3,2016,"Jack Black, Bryan Cranston, Dustin Hoffman"
 tt1386697,Suicide Squad,2016,"Will Smith, Jared Leto, Margot Robbie"
 tt3553442,Whiskey Tango Foxtrot,2016,"Tina Fey, Margot Robbie, Martin Freeman"
+tt2567026
+tt4687880

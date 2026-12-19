@@ -1,2 +1,5 @@
 tt2310332,The Hobbit: The Battle of the Five Armies,2014,"Ian McKellen, Martin Freeman, Richard Armitage"
 tt1587310,Maleficent,2014,"Angelina Jolie, Elle Fanning, Sharlto Copley"
+tt1959490
+tt0816692
+tt1872194
