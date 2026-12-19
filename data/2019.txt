@@ -1,3 +1,4 @@
 tt4777008,Maleficent: Mistress of Evil,2019,"Angelina Jolie, Elle Fanning, Harris Dickinson"
 tt6394270,Bombshell,2019,"Charlize Theron, Nicole Kidman, Margot Robbie"
 tt7131622,Once Upon a Time in... Hollywood,2019,"Leonardo DiCaprio, Brad Pitt, Margot Robbie"
+tt8404614
