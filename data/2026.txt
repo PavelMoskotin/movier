@@ -9,4 +9,4 @@ tt27419420,Street Fighter,2026,"Noah Centineo, Andrew Koji, Callina Liang"
 tt35538033,Resident Evil,2026,"Austin Abrams, Paul Walter Hauser, Zach Cherry"
 tt36948232,Just Play Dead,2026,"Samuel L. Jackson, Eva Green, Eoin Macken"
 tt32588798,Practical Magic 2,2026,"Sandra Bullock, Dianne Wiest, Stockard Channing"
-tt21357150
+tt21357150,Avengers: Doomsday,2026,"Robert Downey Jr., Chris Evans, Chris Hemsworth"
