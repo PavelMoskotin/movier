@@ -8,3 +8,4 @@ tt16995302,The Man with the Bag,2026,"Arnold Schwarzenegger, Alan Ritchson, Awkw
 tt27419420,Street Fighter,2026,"Noah Centineo, Andrew Koji, Callina Liang"
 tt35538033,Resident Evil,2026,"Austin Abrams, Paul Walter Hauser, Zach Cherry"
 tt36948232,Just Play Dead,2026,"Samuel L. Jackson, Eva Green, Eoin Macken"
+tt32588798
