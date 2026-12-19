@@ -1,4 +1,4 @@
 tt0346491,Alexander,2004,"Colin Farrell, Anthony Hopkins, Rosario Dawson"
 tt0346156,Sky Captain and the World of Tomorrow,2004,"Gwyneth Paltrow, Jude Law, Angelina Jolie"
 tt0364045,Taking Lives,2004,"Angelina Jolie, Ethan Hawke, Kiefer Sutherland"
-tt0375679
+tt0375679,Crash,2005,"Don Cheadle, Sandra Bullock, Thandiwe Newton"
