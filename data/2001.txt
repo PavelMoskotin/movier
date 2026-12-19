@@ -2,6 +2,6 @@ tt0120737,The Lord of the Rings: The Fellowship of the Ring,2001,"Elijah Wood, I
 tt0218922,Original Sin,2001,"Antonio Banderas, Angelina Jolie, Thomas Jane"
 tt0146316,Lara Croft: Tomb Raider,2001,"Angelina Jolie, Jon Voight, Iain Glen"
 tt0212985,Hannibal,2001,"Anthony Hopkins, Julianne Moore, Gary Oldman"
-tt0285742
-tt0219965
-tt0243133
+tt0285742,Monster's Ball,2002,"Billy Bob Thornton, Halle Berry, Taylor Simpson"
+tt0219965,Bandits,2001,"Bruce Willis, Billy Bob Thornton, Cate Blanchett"
+tt0243133,The Man Who Wasn't There,2001,"Billy Bob Thornton, Frances McDormand, Michael Badalucco"
