@@ -4,3 +4,5 @@ tt2381941,Focus,2015,"Will Smith, Margot Robbie, Rodrigo Santoro"
 tt2293640,Minions,2015,"Sandra Bullock, Jon Hamm, Michael Keaton"
 tt1291570,Solace,2016,"Anthony Hopkins, Jeffrey Dean Morgan, Abbie Cornish"
 tt2361509,The Intern,2015,"Robert De Niro, Anne Hathaway, Rene Russo"
+tt1340138
+tt1596363

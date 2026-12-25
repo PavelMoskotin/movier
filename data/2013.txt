@@ -4,3 +4,7 @@ tt2194499,About Time,2013,"Domhnall Gleeson, Rachel McAdams, Bill Nighy"
 tt1454468,Gravity,2013,"Sandra Bullock, George Clooney, Ed Harris"
 tt2404463,The Heat,2013,"Sandra Bullock, Michael McDonald, Melissa McCarthy"
 tt1981115,Thor: The Dark World,2013,"Chris Hemsworth, Natalie Portman, Tom Hiddleston"
+tt1211956
+tt2193215
+tt2024544
+tt0816711
