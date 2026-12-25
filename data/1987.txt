@@ -1,2 +1,2 @@
-tt0093773
-tt0093894
+tt0093773,Predator,1987,"Arnold Schwarzenegger, Carl Weathers, Kevin Peter Hall"
+tt0093894,The Running Man,1987,"Arnold Schwarzenegger, Maria Conchita Alonso, Yaphet Kotto"

@@ -5,6 +5,6 @@ tt8404614,The Two Popes,2019,"Jonathan Pryce, Anthony Hopkins, Juan Minujín"
 tt9071322,Dark Waters,2019,"Mark Ruffalo, Anne Hathaway, Tim Robbins"
 tt8543390,Modern Love,2019,"Anne Hathaway, Tina Fey, Andy Garcia"
 tt1298644,The Hustle,2019,"Anne Hathaway, Rebel Wilson, Alex Sharp"
-tt6450804
-tt2935510
+tt6450804,Terminator: Dark Fate,2019,"Linda Hamilton, Arnold Schwarzenegger, Mackenzie Davis"
+tt2935510,Ad Astra,2019,"Brad Pitt, Tommy Lee Jones, Ruth Negga"
 tt7131622

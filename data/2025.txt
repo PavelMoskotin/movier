@@ -4,4 +4,4 @@ tt15940132,War Machine,2026,"Alan Ritchson, Stephan James, Blake Richardson"
 tt31349844,Runner,2026,"Alan Ritchson, Owen Wilson, Rodrigo Santoro"
 tt13650700,A Big Bold Beautiful Journey,2025,"Colin Farrell, Margot Robbie, Jennifer Grant"
 tt7766378,The Electric State,2025,"Chris Pratt, Millie Bobby Brown, Woody Harrelson"
-tt16311594
+tt16311594,F1: The Movie,2025,"Brad Pitt, Damson Idris, Javier Bardem"

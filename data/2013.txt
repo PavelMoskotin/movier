@@ -4,7 +4,7 @@ tt2194499,About Time,2013,"Domhnall Gleeson, Rachel McAdams, Bill Nighy"
 tt1454468,Gravity,2013,"Sandra Bullock, George Clooney, Ed Harris"
 tt2404463,The Heat,2013,"Sandra Bullock, Michael McDonald, Melissa McCarthy"
 tt1981115,Thor: The Dark World,2013,"Chris Hemsworth, Natalie Portman, Tom Hiddleston"
-tt1211956
-tt2193215
-tt2024544
-tt0816711
+tt1211956,Escape Plan,2013,"Sylvester Stallone, Arnold Schwarzenegger, 50 Cent"
+tt2193215,The Counselor,2013,"Michael Fassbender, Penélope Cruz, Cameron Diaz"
+tt2024544,12 Years a Slave,2013,"Chiwetel Ejiofor, Michael Kenneth Williams, Michael Fassbender"
+tt0816711,World War Z,2013,"Brad Pitt, Mireille Enos, Daniella Kertesz"

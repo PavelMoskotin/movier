@@ -5,4 +5,4 @@ tt0325703,Lara Croft: Tomb Raider - The Cradle of Life,2003,"Angelina Jolie, Ger
 tt0307987,Bad Santa,2003,"Billy Bob Thornton, Bernie Mac, Lauren Graham"
 tt0314331,Love Actually,2003,"Hugh Grant, Martine McCutcheon, Liam Neeson"
 tt0138524,Intolerable Cruelty,2003,"George Clooney, Catherine Zeta-Jones, Billy Bob Thornton"
-tt0181852
+tt0181852,Terminator 3: Rise of the Machines,2003,"Arnold Schwarzenegger, Nick Stahl, Kristanna Loken"

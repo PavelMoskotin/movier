@@ -1,3 +1,3 @@
 tt0087182,Dune,1984,"Kyle MacLachlan, Virginia Madsen, Francesca Annis"
-tt0087078
-tt0088247
+tt0087078,Conan the Destroyer,1984,"Arnold Schwarzenegger, Grace Jones, Olivia d&apos;Abo"
+tt0088247,The Terminator,1984,"Arnold Schwarzenegger, Linda Hamilton, Michael Biehn"

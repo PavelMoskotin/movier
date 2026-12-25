@@ -13,5 +13,5 @@ tt21357150,Avengers: Doomsday,2026,"Robert Downey Jr., Chris Evans, Chris Hemswo
 tt32261958,Verity,2026,"Anne Hathaway, Dakota Johnson, Josh Hartnett"
 tt27165187,The End of Oak Street,2026,"Anne Hathaway, Ewan McGregor, Maisy Stella"
 tt31378509,Dune: Part Three,2026,"Timothee Chalamet, Zendaya, Jason Momoa"
-tt36408401
-tt7526136
+tt36408401,The Further Mis-Adventures of Cliff Booth,2026,"Brad Pitt, Elizabeth Debicki, Scott Caan"
+tt7526136,Heart of the Beast,2026,"Brad Pitt, J.K. Simmons, Anna Lambe"

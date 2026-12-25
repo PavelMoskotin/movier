@@ -1,6 +1,6 @@
 tt0109446,The Client,1994,"Susan Sarandon, Tommy Lee Jones, Brad Renfro"
 tt0111257,Speed,1994,"Keanu Reeves, Dennis Hopper, Sandra Bullock"
 tt0110322,Legends of the Fall,1995,"Brad Pitt, Anthony Hopkins, Aidan Quinn"
-tt0111503
+tt0111503,True Lies,1994,"Arnold Schwarzenegger, Jamie Lee Curtis, Tom Arnold"
 tt0110322
-tt0110148
+tt0110148,Interview with the Vampire: The Vampire Chronicles,1994,"Brad Pitt, Tom Cruise, Antonio Banderas"

@@ -1,3 +1,3 @@
 tt0117913,A Time to Kill,1996,"Matthew McConaughey, Sandra Bullock, Samuel L. Jackson"
-tt0116213
-tt0117665
+tt0116213,Eraser,1996,"Arnold Schwarzenegger, Vanessa Williams, James Caan"
+tt0117665,Sleepers,1996,"Robert De Niro, Kevin Bacon, Brad Pitt"
